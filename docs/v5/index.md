@@ -1,9 +1,5 @@
 # Overview
 
-!!! info "RLBot v5 is in pre-release!"
-    v5 is nearly feature-complete and many bots have already migrated.
-    Learn more in the [RLBot v5 Overview](/v5/framework/v5) and start converting your bot today!
-
 Welcome to the RLBot v5 wiki!
 RLBot is a framework for creating offline Rocket League bots.
 The framework uses an official Psyonix API making our bots safe to play with and against.
