@@ -5,8 +5,8 @@ search:
 
 # Overview
 
-!!! tip "RLBot v5 is in pre-release!"
-	Learn more about v5 in the [RLBot v5 Overview](/v5/framework/v5) and start converting your bot today!
+!!! warning "RLBot v4 is deprecated!"
+	We recommend converting your bot to v5. Find migration guides and learn more about v5 in the [RLBot v5 Overview](/v5/framework/v5)!
 
 Welcome to the RLBot wiki!
 RLBot is a framework for creating offline Rocket League bots.
